@@ -1,16 +1,5 @@
-import { Link } from "expo-router";
-import { View } from "react-native";
+import { Redirect } from "expo-router";
 
 export default function Index() {
-  return (
-    <View
-      style={{
-        flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
-      }}
-    >
-      <Link href="/storybook">Open Storybook</Link>
-    </View>
-  );
+  return <Redirect href="/(tabs)" />;
 }
