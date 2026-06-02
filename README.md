@@ -49,12 +49,12 @@ El proyecto incluye un archivo `.env.example` con los valores reales listos para
 
 ```bash
 # Firebase (Authentication). La apiKey es una clave pública de cliente: es seguro exponerla.
-EXPO_PUBLIC_FIREBASE_API_KEY=AIzaSyDxpsb7o4TNGRo1ZV9Tsr3CO_DXbavr31I
-EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN=todo-b05f0.firebaseapp.com
-EXPO_PUBLIC_FIREBASE_PROJECT_ID=todo-b05f0
-EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET=todo-b05f0.firebasestorage.app
-EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=621778658524
-EXPO_PUBLIC_FIREBASE_APP_ID=1:621778658524:web:185e6e425c58b33f308019
+EXPO_PUBLIC_FIREBASE_API_KEY=
+EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN=
+EXPO_PUBLIC_FIREBASE_PROJECT_ID=
+EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET=
+EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=
+EXPO_PUBLIC_FIREBASE_APP_ID=
 
 # Backend (Quarkus). Si se omite, la app cae por defecto a esta misma URL.
 EXPO_PUBLIC_BACKEND_URL=https://todo-app-3777108061.us-central1.run.app
